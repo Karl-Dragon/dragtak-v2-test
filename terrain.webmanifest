@@ -1,9 +1,9 @@
 {
   "name": "DragTak · Terrain",
   "short_name": "DragTak",
-  "id": "/#/terrain",
-  "start_url": "/#/terrain",
-  "scope": "/",
+  "id": "/terrain/",
+  "start_url": "/terrain/#/terrain",
+  "scope": "/terrain/",
   "display": "standalone",
   "orientation": "any",
   "background_color": "#000000",
