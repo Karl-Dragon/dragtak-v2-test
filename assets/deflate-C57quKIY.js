@@ -1,0 +1,1 @@
+import{i as r}from"./TerrainApp-uWoTBx2Z.js";import{B as o}from"./geotiff-BkVR03NU.js";import"./index-CAjJ6HWv.js";import"./index-ByQmvAOv.js";class d extends o{decodeBlock(e){return r(new Uint8Array(e)).buffer}}export{d as default};

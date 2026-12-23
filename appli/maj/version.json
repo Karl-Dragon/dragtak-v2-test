@@ -1,9 +1,9 @@
 {
- "web": "20261223-1829",
- "zip": "https://console.dragtak.fr/appli/maj/web-20261223-1829.zip",
+ "web": "20261223-1830",
+ "zip": "https://console.dragtak.fr/appli/maj/web-20261223-1830.zip",
  "minApk": 224,
  "apk": 251,
  "apkUrl": "",
- "sha256": "40bf1007d5dfa46df4b88bf873d7bfeff8292c5898254691b04665c793acb66a",
- "sig": "l87HSyjPNdfX9p2fLNrITXji3f34jLcjmNF5R4Gu+j5rb4g/E9nYJiizect1LZhZy1k5QpS01YEPVRBoX/QSyw=="
+ "sha256": "8f740f1f8771567a8fcadf670ca8fd424ca39cd5b2922bd8db1af9255ad9b14f",
+ "sig": "vSJ3OOOFf8etU2mrpldHNbiiUZCPBI6M1taoU/crjVEvOm3CGfK+bZvwny1bsH1DlozN9+kQP/44FUfaREt0/A=="
 }
